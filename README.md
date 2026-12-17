@@ -4,7 +4,7 @@ Free, offline text-to-speech for Windows, macOS and Linux. Pick the way you want
 
 ## Download for Windows, Mac or Linux
 
-- **[Download the offline reader (109 MB)](https://github.com/0xkato/local-tts-plugin/releases/download/v0.3.1-beta.1/Local-TTS.html)** to paste text. Open `Local-TTS.html` in Edge, Chrome or Firefox. Choose **Try a sample** or paste an article, then press **Play**. Keep the file to use it again.
+- **[Download the offline reader (107 MB)](https://github.com/0xkato/local-tts-plugin/releases/download/v0.3.1-beta.1/Local-TTS.html)** to paste text. Open `Local-TTS.html` in Edge, Chrome or Firefox. Choose **Try a sample** or paste an article, then press **Play**. Keep the file to use it again.
 - **[Download the browser extension (82 MB ZIP)](https://github.com/0xkato/local-tts-plugin/releases/download/v0.3.1-beta.1/local-tts-0.3.1-chromium.zip)** to listen directly on webpages in Edge or Chrome. Extract the ZIP and open **Start Here.html**. See the [installation steps and Firefox preview](https://github.com/0xkato/local-tts-plugin#read-on-webpages).
 
 Both [portable beta downloads](https://github.com/0xkato/local-tts-plugin/releases/tag/v0.3.1-beta.1) include the same eight English Kokoro voices. Either one works on its own, without an account, Python or a helper app. The reader only saves your text and position if you turn on **Remember**.

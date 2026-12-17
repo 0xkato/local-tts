@@ -1,12 +1,19 @@
 # Local TTS
 
-We didn't want to pay for a text-to-speech Chrome extension, so we built our own.
+Free, offline text-to-speech for Windows, macOS and Linux. Pick the way you want to listen.
 
-## What It Does
+## Download for Windows, Mac or Linux
 
-Paste in an article, hit play, and listen. The app splits your text into sentences and reads them one at a time with natural-sounding neural voices that run entirely on your machine, so you can pause, skip around, and pick up where you left off -- even after closing the app.
+- **[Download the offline reader (109 MB)](https://github.com/0xkato/local-tts-plugin/releases/download/v0.3.1-beta.1/Local-TTS.html)** to paste text. Open `Local-TTS.html` in Edge, Chrome or Firefox. Choose **Try a sample** or paste an article, then press **Play**. Keep the file to use it again.
+- **[Download the browser extension (82 MB ZIP)](https://github.com/0xkato/local-tts-plugin/releases/download/v0.3.1-beta.1/local-tts-0.3.1-chromium.zip)** to listen directly on webpages in Edge or Chrome. Extract the ZIP and open **Start Here.html**. See the [installation steps and Firefox preview](https://github.com/0xkato/local-tts-plugin#read-on-webpages).
 
-## Quick Start
+Both [portable beta downloads](https://github.com/0xkato/local-tts-plugin/releases/tag/v0.3.1-beta.1) include the same eight English Kokoro voices. Either one works on its own, without an account, Python or a helper app. The reader only saves your text and position if you turn on **Remember**.
+
+## Native desktop app for macOS
+
+The rest of this page covers the Python app in this repository. It includes additional engines, a desktop window and automatic saving of your last article and position.
+
+### Set up from source
 
 ```bash
 git clone https://github.com/0xkato/local-tts.git
@@ -26,13 +33,7 @@ VIRTUAL_ENV=~/.local/share/local-tts/voices-env uv pip install ".[voices]"
 `local-tts --check` lists anything that is still missing. `python tts_unified.py`
 starts the app too.
 
-## In your browser
-
-[Local TTS for your browser](https://github.com/0xkato/local-tts-plugin)
-reads text you highlight on any web page with the same voices, in Firefox,
-Chrome and Brave.
-
-## Voices
+### Native voices
 
 Pick one from the engine dropdown, with a voice picker beside it:
 
@@ -51,7 +52,7 @@ app's own Python stays light. The app finds the environment on its own; set
 `LOCAL_TTS_VOICES_PYTHON` to use one somewhere else. Worker output goes to
 `~/.local/share/local-tts/voices-worker.log`.
 
-## Features
+### Desktop features
 
 - **Sentence-by-sentence playback** -- text is split into sentences, played one at a time with the current sentence highlighted
 - **Switch voices mid-article** -- change engine or voice and it carries on from the same sentence in the new voice
@@ -64,7 +65,7 @@ app's own Python stays light. The app finds the environment on its own; set
 - **Reads pasted articles cleanly** -- markdown, links and URLs are stripped rather than spelled out
 - **Dark themed UI** -- colored transport buttons, highlighted current sentence
 
-## Requirements
+### Desktop requirements
 
 - Python 3.10+ with Tk for the app, Python 3.11+ for the voices
 - An Apple Silicon Mac for Kokoro and Ming; Phonon runs anywhere
